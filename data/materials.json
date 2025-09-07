@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "harina-trigo",
+    "nombre": "Harina de trigo",
+    "categoria": "Secos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "harina-integral",
+    "nombre": "Harina integral",
+    "categoria": "Secos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "harina-almendra",
+    "nombre": "Harina de almendra",
+    "categoria": "Secos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "azucar-blanca",
+    "nombre": "Azúcar blanca",
+    "categoria": "Secos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "azucar-morena",
+    "nombre": "Azúcar morena",
+    "categoria": "Secos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "azucar-glass",
+    "nombre": "Azúcar glass",
+    "categoria": "Secos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "cacao-polvo",
+    "nombre": "Cacao en polvo",
+    "categoria": "Secos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "chocolate-cobertura",
+    "nombre": "Chocolate de cobertura",
+    "categoria": "Chocolates",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "mantequilla",
+    "nombre": "Mantequilla",
+    "categoria": "Grasas",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "margarina",
+    "nombre": "Margarina",
+    "categoria": "Grasas",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "aceite-vegetal",
+    "nombre": "Aceite vegetal",
+    "categoria": "Líquidos",
+    "unidad_canonica": "ml"
+  },
+  {
+    "slug": "leche-entera",
+    "nombre": "Leche entera",
+    "categoria": "Lácteos",
+    "unidad_canonica": "ml"
+  },
+  {
+    "slug": "leche-condensada",
+    "nombre": "Leche condensada",
+    "categoria": "Lácteos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "queso-crema",
+    "nombre": "Queso crema",
+    "categoria": "Lácteos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "crema-batir",
+    "nombre": "Crema para batir",
+    "categoria": "Lácteos",
+    "unidad_canonica": "ml"
+  },
+  {
+    "slug": "crema-leche",
+    "nombre": "Crema de leche",
+    "categoria": "Lácteos",
+    "unidad_canonica": "ml"
+  },
+  {
+    "slug": "yogurt-natural",
+    "nombre": "Yogurt natural",
+    "categoria": "Lácteos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "huevos",
+    "nombre": "Huevos",
+    "categoria": "Frescos",
+    "unidad_canonica": "unidad"
+  },
+  {
+    "slug": "polvo-hornear",
+    "nombre": "Polvo de hornear",
+    "categoria": "Leudantes",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "bicarbonato",
+    "nombre": "Bicarbonato de sodio",
+    "categoria": "Leudantes",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "levadura-seca",
+    "nombre": "Levadura seca",
+    "categoria": "Leudantes",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "sal-fina",
+    "nombre": "Sal fina",
+    "categoria": "Secos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "vainilla",
+    "nombre": "Vainilla/extracto",
+    "categoria": "Aromas",
+    "unidad_canonica": "ml"
+  },
+  {
+    "slug": "agua",
+    "nombre": "Agua",
+    "categoria": "Líquidos",
+    "unidad_canonica": "ml"
+  },
+  {
+    "slug": "gelatina-sin-sabor",
+    "nombre": "Gelatina sin sabor",
+    "categoria": "Gelificantes",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "glucosa-liquida",
+    "nombre": "Glucosa líquida",
+    "categoria": "Líquidos",
+    "unidad_canonica": "ml"
+  },
+  {
+    "slug": "miel",
+    "nombre": "Miel",
+    "categoria": "Líquidos",
+    "unidad_canonica": "ml"
+  },
+  {
+    "slug": "jarabe-maiz",
+    "nombre": "Jarabe de maíz",
+    "categoria": "Líquidos",
+    "unidad_canonica": "ml"
+  },
+  {
+    "slug": "maicena",
+    "nombre": "Fécula de maíz",
+    "categoria": "Secos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "fruta-fresca-mixta",
+    "nombre": "Frutas frescas (mixtas)",
+    "categoria": "Frescos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "nueces-mixtas",
+    "nombre": "Frutos secos (mixtos)",
+    "categoria": "Secos",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "fondant",
+    "nombre": "Fondant",
+    "categoria": "Decoración",
+    "unidad_canonica": "g"
+  },
+  {
+    "slug": "sprinkles",
+    "nombre": "Sprinkles/Grageas",
+    "categoria": "Decoración",
+    "unidad_canonica": "g"
+  }
+]

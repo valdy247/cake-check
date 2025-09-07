@@ -1,0 +1,42 @@
+[
+  {
+    "id": "9f48bab8-5b5b-485a-bb6c-c7c1c3fe360a",
+    "email": "mayulichavez2023@gmail.com",
+    "name": "mayuli chavez",
+    "password": "3b85b0a51b8ebfeb48ddfc003b383254:4935122e5ef895543705c7bcfde2ee7dcdc566d906523fa0601f21ec0b4fa60f20a8fef8d3101b4f21f9bad193144bdddfb633bd27260751f926cbac5568ed12",
+    "customProducts": [
+      {
+        "id": "0938d3af-136e-4e55-a0f8-d4ed1760ef38",
+        "name": "dulce de coco",
+        "unit": "g",
+        "pricePerUnit": 0.007
+      },
+      {
+        "id": "2488be91-6eb3-4ff0-98ee-e8e7056b47b6",
+        "name": "mano de obra",
+        "unit": "h",
+        "pricePerUnit": 12
+      }
+    ]
+  },
+  {
+    "id": "ffb2a15b-07a3-4b3b-bc74-f48718fa4f6f",
+    "email": "viladivonne8@gmail.com",
+    "name": "divonne",
+    "password": "3153c5f43c38aabfa66ced49982066df:636a1b68d5e7facb8b95951adb3b7955aecba436dd39ccedd5e1b0467acd5ce1d8b860a786263a09d4e9643bbd207972095a8da1d8e2f7ade05eb36c83c61fcd",
+    "customProducts": [
+      {
+        "id": "ef539163-9831-4922-b5cf-451dc6b9c9b5",
+        "name": "dulce de cco",
+        "unit": "g",
+        "pricePerUnit": 0.007
+      },
+      {
+        "id": "dc5f2087-b6ba-415b-9453-79825246a5bd",
+        "name": "mano de obra",
+        "unit": "h",
+        "pricePerUnit": 12
+      }
+    ]
+  }
+]
